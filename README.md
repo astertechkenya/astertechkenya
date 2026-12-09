@@ -1,4 +1,4 @@
-# Hi, I'm Athanasius Otieno (a.k.a Ethan) 👋
+# Hi, I'm Athanasius Otieno (a.k.a Ethan) 
 
 I run **Aster**, a web developer studio in Nairobi. I design and build fast, hand-made websites for Kenyan businesses: sites that load quickly on any phone, take payments by M-Pesa and card, and come with an admin the owner runs themselves.
 
